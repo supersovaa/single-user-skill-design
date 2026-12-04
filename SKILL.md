@@ -7,6 +7,13 @@ description: Use when designing, introducing, or revising skills for one user wo
 
 Design the skill and its supporting files for the user’s actual workflow. When stable user-specific decisions, operations, or preferences simplify that workflow or make it more predictable, express them as concrete procedures.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| スキル管理 | 単一ユーザー向けのスキルを設計・導入・改訂する |
+| 設計 | 単一ユーザー向けのスキルを設計する |
+
 ## User model
 
 Use the repository-root `user.md` as the source of repository-specific user information.
